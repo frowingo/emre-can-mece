@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Emre Can Mece — Backend Engineer">
+  <defs>
+    <linearGradient id="acc" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ff9f45"/><stop offset="1" stop-color="#f0583a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#ff9f45" stop-opacity="0.18"/><stop offset="1" stop-color="#ff9f45" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="rgba(240,246,252,0.06)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0.35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+    <mask id="m"><rect width="1200" height="340" fill="url(#fade)"/></mask>
+    <clipPath id="r"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="340" fill="#0d1117"/>
+    <rect width="1200" height="340" fill="url(#grid)" mask="url(#m)"/>
+    <rect width="1200" height="340" fill="url(#glow)"/>
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#30363d"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3" fill="#8b949e">BACKEND ENGINEER · ISTANBUL</text>
+    <text x="62" y="170" font-size="72" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Emre Can Mece</text>
+    <rect x="64" y="196" width="72" height="4" rx="2" fill="url(#acc)"/>
+    <text x="64" y="244" font-size="22" fill="#8b949e">Production APIs in <tspan fill="#f0f6fc" font-weight="600">.NET</tspan>, real-time systems in <tspan fill="#f0f6fc" font-weight="600">Go</tspan>, native apps in <tspan fill="#f0f6fc" font-weight="600">Swift</tspan>.</text>
+    <g transform="translate(64 286)">
+      <circle cx="6" cy="-5" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="6" cy="-5" r="5" fill="none" stroke="#3fb950"><animate attributeName="r" values="5;11" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="22" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e">now building <tspan fill="#f0f6fc">FausCrew</tspan> — chores + real-time multiplayer for shared homes</text>
+    </g>
+    <g transform="translate(905 74)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b949e">
+      <text x="0" y="0"><tspan fill="url(#acc)" font-weight="700">$</tspan> whoami --stack</text>
+      <text x="0" y="34">├─ C# · .NET Core</text>
+      <text x="0" y="60">├─ Go · Fiber</text>
+      <text x="0" y="86">├─ Swift · SwiftUI</text>
+      <text x="0" y="112">├─ MongoDB · SQL Server</text>
+      <text x="0" y="138">├─ Redis · Service Bus</text>
+      <text x="0" y="164">└─ Azure · Fly.io</text>
+    </g>
+  </g>
+</svg>

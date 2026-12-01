@@ -1,144 +1,93 @@
-<h1 align="center">Emre Can Mece</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+  <img alt="Emre Can Mece — Backend Engineer" src="assets/header-dark.svg" width="100%" />
+</picture>
 
-<p align="center">
-  .NET Core backend developer building production APIs, integrations, and service-oriented systems.
-</p>
+<br />
+
+I'm a software engineer at **Omnitive**, where I build and run .NET Core backends: microservices,
+REST and XML integrations for customer systems, scheduled jobs and message-driven flows on
+Azure. I care about predictable API contracts, clear service boundaries and treating
+production issues as seriously as features.
+
+Outside work I build products end to end. Lately that means Go services that hold up under
+real-time load, and native iOS apps on top of them.
+
+<br />
+
+<a href="https://github.com/frowingo/fauscrew">
+  <img alt="FausCrew — shared homes, played together" src="https://raw.githubusercontent.com/frowingo/fauscrew/main/assets/banner.png" width="100%" />
+</a>
+
+<table>
+  <tr>
+    <td width="68%" valign="top">
+      <h3><a href="https://github.com/frowingo/fauscrew">FausCrew</a></h3>
+      An app for shared homes: chores with peer review, announcements, and arcade games
+      you play against bots offline or live with your housemates. Matches can even decide
+      who takes which chore.
+      <br /><br />
+      Go backend on Fly.io with a 60 Hz server-authoritative game loop, one-writer-per-room
+      ownership over Redis leases, and a SwiftUI app whose core is shared with Android.
+      Every architectural decision is written down and every optimisation was measured first.
+    </td>
+    <td width="32%" valign="top">
+      <sub>BACKEND</sub><br />
+      Go · Fiber · MongoDB · Valkey · WebSockets
+      <br /><br />
+      <sub>MOBILE</sub><br />
+      SwiftUI · SpriteKit · Swift on Android
+      <br /><br />
+      <a href="https://github.com/frowingo/fauscrew/blob/main/docs/realtime-multiplayer.md"><b>Read the case study →</b></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/frowingo/timora">Timora</a></h4>
+      A focus and process tracker with time-zone-aware reminders. ASP.NET Core MVC,
+      Identity, background services and SMTP, deployed with Docker on Fly.io.
+      <br /><br />
+      <sub>C# · ASP.NET Core · EF Core · PostgreSQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/frowingo/ProductApp-OnionArchitectureExample">ProductApp — Onion Architecture</a></h4>
+      A reference .NET 8 API that applies Onion Architecture with CQRS. It shows the layering
+      and boundaries I use in day-to-day service work.
+      <br /><br />
+      <sub>C# · .NET 8 · CQRS · MediatR</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
 <table>
   <tr>
-    <td width="60%">
-      <p>
-        I work mostly on backend systems with C# and .NET Core: microservices, RESTful/XML
-        integrations, scheduled jobs, message-driven flows, and production support around
-        customer-specific projects.
-      </p>
-      <p>
-        Outside my full-time work, I keep improving with Go backend services, Swift/iOS apps,
-        and clean-architecture experiments that turn technical ideas into usable products.
-      </p>
+    <td width="33%" valign="top">
+      <sub>AT WORK</sub><br />
+      <b>.NET Core services</b><br />
+      Microservices, CQRS, Azure Service Bus, Redis, Hangfire, Azure DevOps CI/CD, Scrum.
     </td>
-    <td width="40%">
-      <ul>
-        <li>Make the core flow obvious</li>
-        <li>Keep API contracts predictable</li>
-        <li>Design around maintainable service boundaries</li>
-        <li>Take production issues seriously</li>
-        <li>Write docs that explain the point fast</li>
-      </ul>
+    <td width="33%" valign="top">
+      <sub>ON THE SIDE</sub><br />
+      <b>Go &amp; Swift products</b><br />
+      Real-time backends, WebSocket protocols, background jobs, native iOS with SwiftUI.
+    </td>
+    <td width="33%" valign="top">
+      <sub>DATA</sub><br />
+      <b>Storage &amp; messaging</b><br />
+      SQL Server, PostgreSQL, MongoDB replica sets, Redis/Valkey streams and queues.
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img alt=".NET Core" src="https://img.shields.io/badge/.NET%20Core-Backend%20Systems-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img alt="Microservices" src="https://img.shields.io/badge/Microservices-CQRS%20%2B%20Events-0969da?style=flat-square" />
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-Service%20Bus%20%2B%20DevOps-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img alt="Go and Swift" src="https://img.shields.io/badge/Also-Go%20%2B%20Swift-2da44e?style=flat-square" />
+  <br />
+  <img alt="Tech stack" src="https://skillicons.dev/icons?i=dotnet,cs,go,swift,azure,mongodb,postgres,redis,docker,git&perline=10" />
+  <br /><br />
+  <a href="https://emrecanmece.iworf.com"><b>emrecanmece.iworf.com</b></a>
 </p>
-
----
-
-### Professional Focus
-
-<table>
-  <tr>
-    <td width="25%"><strong>⚙️ .NET Core</strong><br />Backend APIs, service logic, and full project lifecycle</td>
-    <td width="25%"><strong>🔌 Integrations</strong><br />RESTful and XML APIs for customer-specific systems</td>
-    <td width="25%"><strong>📬 Event-driven</strong><br />CQRS, messaging, Redis, and Azure Service Bus</td>
-    <td width="25%"><strong>🚀 Delivery</strong><br />Hangfire jobs, Azure DevOps CI/CD, Scrum teamwork</td>
-  </tr>
-</table>
-
----
-
-### Dashboard
-
-<p align="center">
-  <img alt="Profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=frowingo&theme=github_dark" />
-</p>
-
----
-
-### Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/frowingo/houseflowAPI">houseflowAPI</a></h3>
-      <p>Backend API foundation for the Houseflow project, focused on clean service structure and integration-ready endpoints.</p>
-      <p>
-        <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-        <img alt="Backend" src="https://img.shields.io/badge/Backend-24292f?style=flat-square" />
-        <img alt="API" src="https://img.shields.io/badge/API-0969da?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/frowingo/houseflowApp">houseflowApp</a></h3>
-      <p>Swift iOS companion app for Houseflow, shaped around fast interaction and practical product flows.</p>
-      <p>
-        <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
-        <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
-        <img alt="Product" src="https://img.shields.io/badge/Product-2da44e?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/frowingo/timora">timora</a></h3>
-      <p>C#/.NET application experiment with an emphasis on structure, maintainability, and readable implementation.</p>
-      <p>
-        <img alt="C Sharp" src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/frowingo/aniWidgets">aniWidgets</a></h3>
-      <p>Swift widget-focused project exploring compact interfaces, app extensions, and glanceable UI patterns.</p>
-      <p>
-        <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
-        <img alt="Widgets" src="https://img.shields.io/badge/Widgets-24292f?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-### Technical Stack
-
-<table>
-  <tr>
-    <td width="33%">
-      <h4>Core Backend</h4>
-      <p>
-        <img alt="Dotnet" src="https://skillicons.dev/icons?i=dotnet" />
-        <img alt="C Sharp" src="https://skillicons.dev/icons?i=cs" />
-        <img alt="Azure" src="https://skillicons.dev/icons?i=azure" />
-      </p>
-      <p>.NET Core APIs, microservices, CQRS, event-driven flows, and production integrations.</p>
-    </td>
-    <td width="33%">
-      <h4>Growing Areas</h4>
-      <p>
-        <img alt="Go" src="https://skillicons.dev/icons?i=go" />
-        <img alt="Swift" src="https://skillicons.dev/icons?i=swift" />
-        <img alt="JavaScript" src="https://skillicons.dev/icons?i=js" />
-      </p>
-      <p>Go backend services, Swift/iOS interfaces, and product-focused experiments.</p>
-    </td>
-    <td width="33%">
-      <h4>Data and Messaging</h4>
-      <p>
-        <img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres" />
-        <img alt="MongoDB" src="https://skillicons.dev/icons?i=mongodb" />
-        <img alt="Redis" src="https://skillicons.dev/icons?i=redis" />
-        <img alt="Git" src="https://skillicons.dev/icons?i=git" />
-      </p>
-      <p>PostgreSQL, MS SQL Server, MongoDB, Redis, Azure Service Bus, and CI/CD workflows.</p>
-    </td>
-  </tr>
-</table>
-
----
