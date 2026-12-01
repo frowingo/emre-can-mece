@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Toolkit — Languages: .NET/C#, Go, Swift, Python. Cloud: Azure, Azure DevOps, CI/CD, Docker. Data: SQL Server, Cosmos DB, MongoDB, Redis, Service Bus, RabbitMQ. Architecture: microservices, REST, SOAP, WCF, Hangfire.">
+<title>Toolkit — Languages: .NET/C#, Go, Swift, Python. Cloud: Azure, Azure DevOps, CI/CD, Docker. Data: SQL Server, Cosmos DB, MongoDB, Redis, Service Bus, RabbitMQ. Architecture: microservices, REST, SOAP, WCF, Hangfire.</title>
+<defs>
+  <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#f8f1e7"/><stop offset="1" stop-color="#e8c9bd"/></linearGradient>
+  <linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#f8f1e7" stop-opacity="0"/><stop offset="0.5" stop-color="#f8f1e7" stop-opacity="0.55"/><stop offset="1" stop-color="#e8c9bd" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx="1.0" cy="1.0" r="0.8" gradientTransform="translate(1.0 1.0) scale(0.55 1) translate(-1.0 -1.0)"><stop offset="0" stop-color="#e7a3a0" stop-opacity="0.2"/><stop offset="0.55" stop-color="#e7a3a0" stop-opacity="0.070"/><stop offset="1" stop-color="#e7a3a0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="shade" cx="0.0" cy="0.0" r="0.7" gradientTransform="translate(0.0 0.0) scale(0.5 1) translate(0.0 0.0)"><stop offset="0" stop-color="#0b0b0b" stop-opacity="0.55"/><stop offset="1" stop-color="#0b0b0b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#0b0b0b" stop-opacity="0.22"/><stop offset="0.2" stop-color="#0b0b0b" stop-opacity="0.055"/><stop offset="0.38" stop-color="#0b0b0b" stop-opacity="0"/><stop offset="0.62" stop-color="#0b0b0b" stop-opacity="0"/><stop offset="0.8" stop-color="#0b0b0b" stop-opacity="0.055"/><stop offset="1" stop-color="#0b0b0b" stop-opacity="0.22"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#f8f1e7" stroke-opacity="0.06"/></pattern>
+  <linearGradient id="gf" x1="0" x2="1"><stop offset="0.45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="gm"><rect width="1200" height="300" fill="url(#gf)"/></mask>
+  <clipPath id="clip"><rect width="1200" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="300" fill="#5b0f18"/>
+  <rect width="1200" height="300" fill="url(#grid)" mask="url(#gm)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <rect width="1200" height="300" fill="url(#shade)"/>
+  <rect width="1200" height="300" fill="url(#edge)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="21.5" fill="none" stroke="#7a2530"/>
+<rect x="60" y="0" width="1080" height="1" fill="url(#hair)"/>
+<text x="64" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" letter-spacing="2.6" fill="#c09894" text-anchor="start"><tspan fill="#f0d6c8" font-weight="600">02</tspan> — TOOLKIT</text>
+<text x="64.0" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#f0d6c8" text-anchor="start">LANGUAGES</text>
+<text x="64.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#f8f1e7" text-anchor="start">.NET / C#</text>
+<text x="64.0" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Go</text>
+<text x="64.0" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Swift</text>
+<text x="64.0" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Python</text>
+<rect x="332.0" y="112" width="1" height="150" fill="#7a2530"/>
+<text x="360.0" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#f0d6c8" text-anchor="start">CLOUD &amp; DEVOPS</text>
+<text x="360.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#f8f1e7" text-anchor="start">Microsoft Azure</text>
+<text x="360.0" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Azure DevOps</text>
+<text x="360.0" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">CI/CD</text>
+<text x="360.0" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Docker</text>
+<rect x="600.0" y="112" width="1" height="150" fill="#7a2530"/>
+<text x="628.0" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#f0d6c8" text-anchor="start">DATA &amp; MESSAGING</text>
+<text x="628.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#f8f1e7" text-anchor="start">SQL Server · Cosmos DB</text>
+<text x="628.0" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">MongoDB · Redis</text>
+<text x="628.0" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Azure Service Bus</text>
+<text x="628.0" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">RabbitMQ</text>
+<rect x="868.0" y="112" width="1" height="150" fill="#7a2530"/>
+<text x="896.0" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#f0d6c8" text-anchor="start">ARCHITECTURE</text>
+<text x="896.0" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#f8f1e7" text-anchor="start">Microservices</text>
+<text x="896.0" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Design patterns</text>
+<text x="896.0" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">REST · SOAP · WCF</text>
+<text x="896.0" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#e3cfc6" text-anchor="start">Hangfire</text>
+</svg>

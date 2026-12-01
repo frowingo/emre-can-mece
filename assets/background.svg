@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="408" viewBox="0 0 1200 408" role="img" aria-label="Background — Computer Engineering at Kocaeli University (2021–2025). NLP thesis with LLM APIs, academic RAG workflows, university .NET Core web apps. AIESEC and Kocaeli University Software Club.">
+<title>Background — Computer Engineering at Kocaeli University (2021–2025). NLP thesis with LLM APIs, academic RAG workflows, university .NET Core web apps. AIESEC and Kocaeli University Software Club.</title>
+<defs>
+  <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#5b0f18"/><stop offset="1" stop-color="#7d1b27"/></linearGradient>
+  <linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#5b0f18" stop-opacity="0"/><stop offset="0.5" stop-color="#5b0f18" stop-opacity="0.55"/><stop offset="1" stop-color="#7d1b27" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx="1.0" cy="0.0" r="0.8" gradientTransform="translate(1.0 0.0) scale(0.55 1) translate(-1.0 -0.0)"><stop offset="0" stop-color="#5b0f18" stop-opacity="0.16"/><stop offset="0.55" stop-color="#5b0f18" stop-opacity="0.056"/><stop offset="1" stop-color="#5b0f18" stop-opacity="0"/></radialGradient>
+  <radialGradient id="shade" cx="0.0" cy="1.0" r="0.7" gradientTransform="translate(0.0 1.0) scale(0.5 1) translate(0.0 -1.0)"><stop offset="0" stop-color="#0b0b0b" stop-opacity="0.1"/><stop offset="1" stop-color="#0b0b0b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#0b0b0b" stop-opacity="0.1"/><stop offset="0.2" stop-color="#0b0b0b" stop-opacity="0.025"/><stop offset="0.38" stop-color="#0b0b0b" stop-opacity="0"/><stop offset="0.62" stop-color="#0b0b0b" stop-opacity="0"/><stop offset="0.8" stop-color="#0b0b0b" stop-opacity="0.025"/><stop offset="1" stop-color="#0b0b0b" stop-opacity="0.1"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#0b0b0b" stroke-opacity="0.04"/></pattern>
+  <linearGradient id="gf" x1="0" x2="1"><stop offset="0.45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="gm"><rect width="1200" height="408" fill="url(#gf)"/></mask>
+  <clipPath id="clip"><rect width="1200" height="408" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="408" fill="#f8f1e7"/>
+  <rect width="1200" height="408" fill="url(#grid)" mask="url(#gm)"/>
+  <rect width="1200" height="408" fill="url(#glow)"/>
+  <rect width="1200" height="408" fill="url(#shade)"/>
+  <rect width="1200" height="408" fill="url(#edge)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="407" rx="21.5" fill="none" stroke="#e2d3c3"/>
+<rect x="60" y="0" width="1080" height="1" fill="url(#hair)"/>
+<text x="64" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" letter-spacing="2.6" fill="#8d847a" text-anchor="start"><tspan fill="#5b0f18" font-weight="600">03</tspan> — BACKGROUND</text>
+<text x="64" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6" fill="#0b0b0b" text-anchor="start">Kocaeli University</text>
+<text x="64" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start"><tspan fill="#5b0f18" font-weight="600">BSc Computer Engineering</tspan>  ·  2021 – 2025</text>
+<text x="64" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#5b0f18" text-anchor="start">THESIS</text>
+<text x="210" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">NLP product on LLM APIs: built datasets, trained a model and shipped it</text>
+<text x="210" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">in the app.</text>
+<text x="64" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#5b0f18" text-anchor="start">RESEARCH</text>
+<text x="210" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">Retrieval-augmented generation (RAG) workflows over verified</text>
+<text x="210" y="316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">academic data.</text>
+<text x="64" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#5b0f18" text-anchor="start">FACULTY APPS</text>
+<text x="210" y="358" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">.NET Core full-stack web apps for faculty processes, analysis to release.</text>
+<radialGradient id="in1a" cx="1" cy="1" r="0.95"><stop offset="0" stop-color="#5b0f18" stop-opacity="0.14"/><stop offset="1" stop-color="#5b0f18" stop-opacity="0"/></radialGradient><radialGradient id="in1b" cx="0" cy="0" r="0.8"><stop offset="0" stop-color="#0b0b0b" stop-opacity="0.054"/><stop offset="1" stop-color="#0b0b0b" stop-opacity="0"/></radialGradient><rect x="872" y="96" width="288" height="264" rx="16" fill="#fcf8f2"/><rect x="872" y="96" width="288" height="264" rx="16" fill="url(#in1a)"/><rect x="872" y="96" width="288" height="264" rx="16" fill="url(#in1b)"/><rect x="872.5" y="96.5" width="287" height="263" rx="15.5" fill="none" stroke="#e6d8c8"/>
+<text x="900" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#5b0f18" text-anchor="start">COMMUNITY</text>
+<text x="900" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="0" fill="#0b0b0b" text-anchor="start">AIESEC</text>
+<text x="900" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">Business development · Global</text>
+<text x="900" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">Talent PM · 2022</text>
+<text x="900" y="269" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="0" fill="#0b0b0b" text-anchor="start">Software Club</text>
+<text x="900" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">Algorithms team · Kocaeli</text>
+<text x="900" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#4b4540" text-anchor="start">University · 2022</text>
+</svg>
