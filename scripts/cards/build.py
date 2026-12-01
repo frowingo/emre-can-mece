@@ -96,12 +96,12 @@ class Card:
         num, _, rest = s.partition(" — ")
         if rest:  # "01 — About": the number carries the accent
             self.text(x, y, [(num, {"fill": self.t["tag"], "w": 600}), (" — " + rest.upper(), {})],
-                      size=13, mono=True, ls=2.6, fill=fill or self.t["faint"])
+                      size=14.5, mono=True, ls=2.6, fill=fill or self.t["faint"])
         else:
-            self.text(x, y, s.upper(), size=13, mono=True, ls=2.6, fill=fill or self.t["faint"])
+            self.text(x, y, s.upper(), size=14.5, mono=True, ls=2.6, fill=fill or self.t["faint"])
 
     def tag(self, x, y, s):
-        self.text(x, y, s.upper(), size=12, w=600, mono=True, ls=2, fill=self.t["tag"])
+        self.text(x, y, s.upper(), size=14, w=600, mono=True, ls=2, fill=self.t["tag"])
 
     def title(self, x, y, s, size=30):
         self.text(x, y, s, size=size, w=700, ls=-0.6 if size > 28 else -0.3)
@@ -185,13 +185,13 @@ c.text(62, 170, "Emre Can Mece", size=72, w=700, ls=-2)
 c.raw(f'<rect x="64" y="196" width="72" height="4" rx="2" fill="{T["a1"]}"/>')
 b = {"fill": T["fg"], "w": 600}
 c.text(64, 244, [("Production APIs in ", {}), (".NET", b), (", real-time systems in ", {}), ("Go", b),
-                 (", native apps in ", {}), ("Swift", b), (".", {})], size=22, fill=T["muted"])
+                 (", native apps in ", {}), ("Swift", b), (".", {})], size=25, fill=T["muted"])
 c.raw(f'''<g transform="translate(64 286)">
   <circle cx="6" cy="-5" r="5" fill="{T['green']}"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
   <circle cx="6" cy="-5" r="5" fill="none" stroke="{T['green']}"><animate attributeName="r" values="5;11" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="2.4s" repeatCount="indefinite"/></circle>
 </g>''')
 c.text(86, 286, [("backend developer at ", {}), ("Omnitive", {"fill": T["fg"]}), (" · logistics & retail systems on Azure", {})],
-       size=15, mono=True, fill=T["muted"])
+       size=16, mono=True, fill=T["muted"])
 k = c.inset(862, 40, 298, 260, "black", rx=18)
 c.tree(890, 0, "whoami --stack", ["C# · .NET Core", "Go · Swift · Python", "SQL Server · Cosmos DB",
                                   "Redis · Service Bus", "Azure · Azure DevOps", "Docker · Hangfire"], k, box=(40, 260))
@@ -200,12 +200,11 @@ c.save("header.svg", glow=(0.62, 0.0))
 # ---------- experience: white, the six areas sit on a stone panel ----------
 c = Card(1200, 600, "white", "Experience — Backend Developer at Omnitive, May 2024 to present. .NET Core microservices, "
          "customer integrations, SQL Server and Cosmos DB, Hangfire, Azure Service Bus, Redis, Azure DevOps.")
-c.eyebrow(64, 78, "01 — Experience")
-c.title(64, 136, "Backend Developer", size=40)
-c.text(64, 172, [("Omnitive", {"fill": T["a1"], "w": 600}), ("  ·  İstanbul  ·  May 2024 – Present", {})], size=18, fill=T["muted"])
-c.para(64, 222, "I build and run .NET Core services for logistics and retail customers on Azure: REST APIs, "
-       "integrations, messaging, background processing and the production support that keeps them healthy.", 1060, size=19, lh=30)
-k = c.inset(40, 284, 1120, 236, "stone", rx=18)
+c.eyebrow(64, 80, "01 — Experience")
+c.title(64, 140, "Backend Developer", size=42)
+c.text(64, 180, [("Omnitive", {"fill": T["a1"], "w": 600}), ("  ·  İstanbul  ·  May 2024 – Present", {})], size=23, fill=T["muted"])
+y = c.para(64, 236, "I build and run .NET Core services for logistics and retail customers on Azure: REST APIs, "
+           "integrations, messaging, background processing and the production support that keeps them healthy.", 1072, size=26, lh=39)
 items = [
     ("Services", "Secure, maintainable .NET Core microservices and REST APIs."),
     ("Integrations", "Customer-specific integrations over REST, SOAP and WCF."),
@@ -215,73 +214,88 @@ items = [
     ("Teamwork", "Analysis to release with web and mobile teams in Scrum."),
 ]
 colw = (1136 - 64) / 3
-for i, (lab, body) in enumerate(items):
-    col, row = i % 3, i // 3
-    x, y = 64 + col * colw + (28 if col else 0), 330 + row * 100
-    if col and row == 0:
-        c.body.append(f'<rect x="{64 + col * colw:.1f}" y="310" width="1" height="184" fill="{k["border"]}"/>')
-    c.tag(x, y, lab)
-    c.para(x, y + 30, body, colw - 60, size=17, lh=27, fill=k["muted"])
-c.text(64, 566, "DOMAIN", size=12, w=600, mono=True, ls=2, fill=T["faint"])
-c.chips(150, 567, ["Shipping", "Carrier integrations", "Inventory", "Billing", "Returns"])
+BODY, LH = 24, 35
+lines = lambda t: len(wrap(t, colw - 56, 400, BODY))
+rows_h = [max(lines(b) for _, b in items[r * 3:r * 3 + 3]) for r in range(2)]
+top = y + 40
+panel_h = 44 + sum(40 + n * LH for n in rows_h) + 18 * (len(rows_h) - 1) + 14
+k = c.inset(40, top, 1120, panel_h, "stone", rx=18)
+ry = top + 52
+for r in range(2):
+    for col in range(3):
+        lab, body = items[r * 3 + col]
+        x = 64 + col * colw + (28 if col else 0)
+        c.tag(x, ry, lab)
+        c.para(x, ry + 36, body, colw - 56, size=BODY, lh=LH, fill=k["muted"])
+    ry += 40 + rows_h[r] * LH + 18
+for col in (1, 2):
+    c.body.append(f'<rect x="{64 + col * colw:.1f}" y="{top + 26}" width="1" height="{panel_h - 52}" fill="{k["border"]}"/>')
+dy = top + panel_h + 50
+c.text(64, dy, "DOMAIN", size=14, w=600, mono=True, ls=2, fill=T["faint"])
+c.chips(168, dy + 1, ["Shipping", "Carrier integrations", "Inventory", "Billing", "Returns"])
+c.h = dy + 40
 c.save("experience.svg", glow=(0.0, 0.0))
 
 # ---------- toolkit: the one full burgundy card ----------
 T = THEMES["wine"]
-c = Card(1200, 300, "wine", "Toolkit — Languages: .NET/C#, Go, Swift, Python. Cloud: Azure, Azure DevOps, CI/CD, Docker. "
+c = Card(1200, 345, "wine", "Toolkit — Languages: .NET/C#, Go, Swift, Python. Cloud: Azure, Azure DevOps, CI/CD, Docker. "
          "Data: SQL Server, Cosmos DB, MongoDB, Redis, Service Bus, RabbitMQ. Architecture: microservices, REST, SOAP, WCF, Hangfire.")
-c.eyebrow(64, 78, "02 — Toolkit")
+c.eyebrow(64, 80, "02 — Toolkit")
 cols = [("Languages", [".NET / C#", "Go", "Swift", "Python"]),
         ("Cloud & DevOps", ["Microsoft Azure", "Azure DevOps", "CI/CD", "Docker"]),
         ("Data & messaging", ["SQL Server · Cosmos DB", "MongoDB · Redis", "Azure Service Bus", "RabbitMQ"]),
         ("Architecture", ["Microservices", "Design patterns", "REST · SOAP · WCF", "Hangfire"])]
-colw = (1136 - 64) / 4
+# uneven columns: the data column carries the longest values
+weights = [0.8, 1.0, 1.25, 0.95]
+edges = [64 + (1136 - 64) * sum(weights[:i]) / sum(weights) for i in range(4)]
 for i, (lab, vals) in enumerate(cols):
-    x = 64 + i * colw + (28 if i else 0)
+    x = edges[i] + (28 if i else 0)
     if i:
-        c.vline(64 + i * colw, 112, 262)
-    c.tag(x, 126, lab)
+        c.vline(edges[i], 114, 305)
+    c.tag(x, 130, lab)
     for j, v in enumerate(vals):
-        c.text(x, 166 + j * 30, v, size=18, fill=T["fg"] if j == 0 else T["muted"], w=500 if j == 0 else 400)
+        c.text(x, 178 + j * 38, v, size=23, fill=T["fg"] if j == 0 else T["muted"], w=500 if j == 0 else 400)
 c.save("toolkit.svg", glow=(1.0, 1.0))
 
 # ---------- background: white ----------
 T = THEMES["white"]
-c = Card(1200, 370, "white", "Background — Computer Engineering at Kocaeli University (2021–2025). NLP thesis with LLM APIs, "
+c = Card(1200, 400, "white", "Background — Computer Engineering at Kocaeli University (2021–2025). NLP thesis with LLM APIs, "
          "academic RAG workflows, university .NET Core web apps. AIESEC and Kocaeli University Software Club.")
-c.eyebrow(64, 78, "03 — Background")
-c.title(64, 134, "Kocaeli University", size=32)
-c.text(64, 166, [("BSc Computer Engineering", {"fill": T["a1"], "w": 600}), ("  ·  2021 – 2025", {})], size=17, fill=T["muted"])
+c.eyebrow(64, 80, "03 — Background")
+c.title(64, 140, "Kocaeli University", size=34)
+c.text(64, 176, [("BSc Computer Engineering", {"fill": T["a1"], "w": 600}), ("  ·  2021 – 2025", {})], size=22, fill=T["muted"])
 rows = [("Thesis", "NLP product on LLM APIs: built datasets, trained a model and shipped it in the app."),
         ("Research", "Retrieval-augmented generation (RAG) workflows over verified academic data."),
         ("Faculty apps", ".NET Core full-stack web apps for faculty processes, analysis to release.")]
-y = 222
+y = 236
 for lab, body in rows:
     c.tag(64, y, lab)
-    y = c.para(210, y, body, 610, size=17, lh=26) + 42
-k = c.inset(872, 96, 288, y - 136, "paper", rx=16)
-c.tag(900, 136, "Community")
-c.text(900, 176, "AIESEC", size=18, w=600)
-yy = c.para(900, 202, "Business development · Global Talent PM · 2022", 236, size=15, lh=23)
-c.text(900, yy + 44, "Software Club", size=18, w=600)
-c.para(900, yy + 70, "Algorithms team · Kocaeli University · 2022", 236, size=15, lh=23)
-c.h = y + 8
+    y = c.para(222, y, body, 600, size=24, lh=35) + 50
+k = c.inset(862, 100, 298, y - 136, "paper", rx=16)
+c.tag(892, 142, "Community")
+for i, (org, lines_) in enumerate([("AIESEC", ["Business development", "Global Talent PM · 2022"]),
+                                  ("Software Club", ["Algorithms team", "Kocaeli University · 2022"])]):
+    by = 188 + i * 120
+    c.text(892, by, org, size=23, w=600)
+    for j, ln in enumerate(lines_):
+        c.text(892, by + 32 + j * 30, ln, size=20, fill=T["muted"])
+c.h = y + 4
 c.save("background.svg", glow=(1.0, 0.0))
 
 # ---------- selected work: paper, stats in the same black terminal as the header ----------
 T = THEMES["paper"]
 c = Card(1200, 330, "paper", "Selected work: FausCrew — chores, announcements and real-time multiplayer games for shared homes. Read the case study.")
-c.eyebrow(64, 78, "04 — Selected work")
-c.raw(f'<clipPath id="ic"><rect x="64" y="104" width="64" height="64" rx="15"/></clipPath>'
-      f'<image x="64" y="104" width="64" height="64" href="{ICON}" xlink:href="{ICON}" clip-path="url(#ic)"/>')
-c.title(148, 140, "FausCrew", size=34)
+c.eyebrow(64, 80, "04 — Selected work")
+c.raw(f'<clipPath id="ic"><rect x="64" y="106" width="68" height="68" rx="16"/></clipPath>'
+      f'<image x="64" y="106" width="68" height="68" href="{ICON}" xlink:href="{ICON}" clip-path="url(#ic)"/>')
+c.title(152, 144, "FausCrew", size=36)
 FAUS = "#e8702a"  # FausCrew's own orange, used only inside its card
-c.text(149, 166, "Shared homes, played together.", size=16, fill=FAUS, w=500)
-y = c.para(64, 214, "Chores with peer review, announcements and short arcade games played offline against "
+c.text(153, 172, "Shared homes, played together.", size=21, fill=FAUS, w=500)
+y = c.para(64, 228, "Chores with peer review, announcements and short arcade games played offline against "
            "bots or live with housemates. A Go backend with a 60 Hz server-authoritative loop and a "
-           "SwiftUI app whose core is shared with Android.", 700, size=17, lh=27)
-c.text(64, y + 48, CTA(T, "Read the case study"), size=16)
-c.h = max(y + 86, 310)
+           "SwiftUI app whose core is shared with Android.", 740, size=24, lh=35)
+c.text(64, y + 56, CTA(T, "Read the case study"), size=21)
+c.h = max(y + 100, 320)
 k = dict(c.inset(862, 40, 298, c.h - 80, "black", rx=18), a1=FAUS)
 c.tree(890, 0, "fauscrew --stats", ["60 Hz game loop", "33 written ADRs", "590+ Go tests (-race)",
                                      "~75k lines of Swift", "Swift core on Android"], k, box=(40, c.h - 80))
@@ -295,20 +309,22 @@ projects = [
     ("productapp", "ProductApp", ".NET 8 · Onion · CQRS",
      "Reference API applying Onion Architecture with CQRS and MediatR: the layering I use in day-to-day service work."),
 ]
+# both cards share the taller height so the row stays even
+desc_lines = max(len(wrap(d, 512, 400, 24)) for *_, d in projects)
+ph = 158 + desc_lines * 36 + 78
 for key, title, stack_, desc in projects:
-    c = Card(600, 270, "white", f"{title} — {stack_}. {desc}")
-    c.title(44, 72, title, size=30)
-    c.text(44, 104, stack_, size=14, mono=True, fill=T["a2"])
-    c.para(44, 148, desc, 512, size=17, lh=27)
-    c.text(44, 236, CTA(T, "View repository"), size=15)
+    c = Card(600, ph, "white", f"{title} — {stack_}. {desc}")
+    c.title(44, 76, title, size=34)
+    c.text(44, 112, stack_, size=16, mono=True, fill=T["a2"])
+    c.para(44, 166, desc, 512, size=24, lh=36)
+    c.text(44, ph - 40, CTA(T, "View repository"), size=21)
     c.save(f"project-{key}.svg", glow=(1.0, 0.0))
 
 # ---------- footer: deep black ----------
 T = THEMES["black"]
 c = Card(1200, 150, "black", "Let's build something reliable — emrecanmece.iworf.com")
-c.text(64, 88, [("Let's build something ", {}), ("reliable.", {"fill": T["a1"]})], size=34, w=700, ls=-0.8)
-c.text(1136, 74, CTA(T, "emrecanmece.iworf.com"), size=16, mono=True, anchor="end")
-c.text(1136, 104, "Omnitive  ·  İstanbul – Kocaeli", size=13, mono=True, fill=T["faint"], anchor="end")
+c.text(64, 87, [("Let's build something ", {}), ("reliable.", {"fill": T["a1"]})], size=36, w=700, ls=-0.8)
+c.text(1136, 82, CTA(T, "emrecanmece.iworf.com"), size=21, mono=True, anchor="end")
 c.save("footer.svg", glow=(0.0, 1.0))
 
 print("ok")
