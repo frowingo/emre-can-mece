@@ -19,7 +19,8 @@
 </p>
 
 <p>
-<a href="https://github.com/frowingo/timora"><img alt="Timora — focus and process tracker with time-zone-aware reminders. C#, ASP.NET Core, PostgreSQL." src="assets/project-timora.svg" width="49.6%" /></a><a href="https://github.com/frowingo/ProductApp-OnionArchitectureExample"><img alt="ProductApp — reference .NET 8 API applying Onion Architecture with CQRS and MediatR." src="assets/project-productapp.svg" width="49.6%" /></a>
+<a href="https://github.com/frowingo/timora"><img alt="Timora — focus and process tracker with time-zone-aware reminders. C#, ASP.NET Core, PostgreSQL." src="assets/project-timora.svg" width="49.3%" /></a>
+<a href="https://github.com/frowingo/ProductApp-OnionArchitectureExample"><img alt="ProductApp — reference .NET 8 API applying Onion Architecture with CQRS and MediatR." src="assets/project-productapp.svg" width="49.3%" /></a>
 </p>
 
 <p>
